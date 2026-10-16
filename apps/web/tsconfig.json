@@ -9,7 +9,7 @@
     "jsx": "preserve",
     "incremental": true,
     "isolatedModules": true,
-    "types": ["node", "react", "react-dom"]
+    "types": ["bun", "node", "react", "react-dom"]
   },
   "include": [
     "next-env.d.ts",
