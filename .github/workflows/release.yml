@@ -66,7 +66,7 @@ jobs:
           TRACEWHY_CORE_BINARY: ${{ github.workspace }}/target/${{ matrix.rust_target }}/release/tracewhy-trace-core
         run: ./scripts/package-release.sh "${GITHUB_REF_NAME}" "${{ matrix.arch }}"
       - run: ./scripts/verify-release.sh "dist/tracewhy-linux-${{ matrix.arch }}.tar.gz"
-      - uses: anchore/sbom-action@3ad7283483fc7af8ff2b4ea19663c2d5ca935e26 # v0.24.2
+      - uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
         with:
           path: dist/stage/tracewhy
           format: spdx-json
